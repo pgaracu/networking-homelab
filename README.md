@@ -54,7 +54,44 @@ the physical lab rather than replace it.
 
 ## Proposed architecture
 
+```mermaid
+flowchart TD
+    ISP["Cellular ISP gateway"] --> FW["Proposed x86 firewall"]
+    FW --> CORE["Switch A: stable managed core/access"]
+
+    CORE --> MGMT["Existing Pi 4: management and monitoring"]
+    CORE --> NAS["Pi 5: proposed NAS role"]
+    CORE --> MESH["Existing Meshforce system"]
+    CORE -->|"Proposed optical VLAN trunk"| LAB["Switch B: experimental access"]
+
+    LAB --> PI["Existing Pi 4: test endpoint"]
+    LAB --> PC["Laptop or additional endpoints"]
+
+    CORE -.-> AP["Future VLAN-aware access point"]
+    AP -.-> IOT["ecobee3 lite: IoT endpoint"]
+```
+My ISP gateway device provides the WAN connection. The proposed firewall controls internal routing and security. 
+The experimental switch provides an isolated area for physical networking experiments, and it is where power management
+experiments and on-demand (not always-on) equipment will be hosted. Dashed connections represent future additions. 
+
 ![Logical network diagram](diagrams/exported/logical.svg)
+
+```mermaid
+flowchart TD
+    ISP["Cellular ISP gateway"] --> FW["Proposed x86 firewall"]
+    FW --> CORE["Switch A: stable managed core/access"]
+
+    CORE --> MGMT["Existing Pi 4: management and monitoring"]
+    CORE --> NAS["Pi 5: proposed NAS role"]
+    CORE --> MESH["Existing Meshforce system"]
+    CORE -->|"Proposed optical VLAN trunk"| LAB["Switch B: experimental access"]
+
+    LAB --> PI["Existing Pi 4: test endpoint"]
+    LAB --> PC["Laptop or additional endpoints"]
+
+    CORE -.-> AP["Future VLAN-aware access point"]
+    AP -.-> IOT["ecobee3 lite: IoT endpoint"]
+```
 
 ![Power architecture](diagrams/exported/power.svg)
 
