@@ -13,7 +13,7 @@ The lab will have two operational areas:
 
 Questions and recommendations are always welcome!
 
-# Goals
+## Goals
 
 The primary goal is to learn and have fun, and second: 
 
@@ -27,7 +27,7 @@ The primary goal is to learn and have fun, and second:
 - Develop a fundamental knowledge base in infrastructure automation,
   optical networking, wireless, or edge networking.
 
-# Design principles
+## Design principles
 
 I designed this homelab keeping in mind equipment loudness, power efficiency, and power management. I envision a homelab that is:
 
@@ -38,13 +38,27 @@ I designed this homelab keeping in mind equipment loudness, power efficiency, an
 - Locally manageable without requiring cloud services where practical.
 - Reproducible through diagrams, configurations, and lab reports.
 
-# Proposed architecture
+## Learning environments
+
+### Physical home lab
+
+Physical equipment will support experiments with copper and optical links,
+VLANs, switching resilience, wireless connectivity, Raspberry Pi services,
+monitoring, storage, and power management.
+
+### Vendor-specific labs
+
+Junos and Cisco virtual environments will support platform-specific
+configuration and troubleshooting practice. These exercises complement
+the physical lab rather than replace it.
+
+## Proposed architecture
 
 ![Logical network diagram](diagrams/exported/logical.svg)
 
 ![Power architecture](diagrams/exported/power.svg)
 
-# Planned experiments
+## Planned experiments
 
 The following experiments cover the topics listed above:
 
@@ -55,22 +69,22 @@ The following experiments cover the topics listed above:
 5. Copper and optical link comparison
 6. Network monitoring and alerting
 7. Automated configuration backup and validation
-8. Safe shutdown and startup through UPS and smart-PDU integration
+8. Safe shutdown and startup through UPS and smart-PDU integration (if budget permits, else controlled via smart plugs)
 9. Failure injection and recovery measurement
 
-# Project status
+## Project status
 
 - [x] Define project goals
-- [x] Draft logical architecture
+- [ ] Draft logical architecture
 - [ ] Finalize exact bill of materials
-- [ ] Acquire equipment
+- [ ] Acquire remaining equipment
 - [ ] Build the always-on infrastructure plane
 - [ ] Build the experimental plane
 - [ ] Complete the first five experiments
 - [ ] Publish measurements and lessons learned
-- [ ] Complete CCNA and/or JNCIA-Junos 
+- [ ] Complete CCNA and/or JNCIA-Junos
 
-# Documentation
+## Documentation
 
 - [Architecture](docs/architecture.md)
 - [Addressing and VLAN plan](docs/addressing-and-vlans.md)
@@ -79,7 +93,7 @@ The following experiments cover the topics listed above:
 - [Bill of materials](budget/bill-of-materials.md)
 - [Learning roadmap](docs/learning-roadmap.md)
 
-# Current stage
+## Current stage
 
 This repository currently represents the proposed design. Planned
 configurations and expected outcomes will be replaced or supplemented by
